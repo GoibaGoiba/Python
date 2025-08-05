@@ -1,0 +1,23 @@
+lista=[4,5,3,5]
+print("Lista inicial: {}".format(lista))
+lista.append(2)
+print("Acrescenta um item na lista: {}".format(lista))
+lista.insert(2,-3)
+print("Insere em uma posição específica da lista um item específico, empurrando o item da posição desejada uma casa para frente ao invés de substituilo: {}".format(lista))
+lista.remove(4)
+print("Remove um item da lista: {}".format(lista))
+lista.sort()
+print("Arruma os itens na lista de forma crescente: {}".format(lista))
+lista.reverse()
+print("Arruma a lista de forma descrescente: {}".format(lista))
+qnt=lista.count(5)
+print("Conta quantas vezes aparece na lista: {}".format(qnt))
+exc=lista.pop()
+print("Remove o último item da lista caso não seja indicado uma casa que deva ser removida: {}".format(lista))
+print(exc)
+del lista[2]
+print("Deleta uma casa específica da lista: {}".format(lista))
+del lista[2:5]
+print("Deleta de uma casa específica até uma outra casa {}".format(lista))
+lista.clear()
+print("Limpa a lista inteira: {}".format(lista))
